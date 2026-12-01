@@ -7,6 +7,10 @@
 - GUSTAVO AZEVEDO GOMYDE - RA: 10424543  
 - RAFAEL HESSEL SICHETTI - RA: 10375395
 
+## VÍDEO DE APRESENTAÇÃO DO PROJETO
+
+https://www.youtube.com/watch?v=fbDjIiDC_p4 
+
 ## TEMA
 
 Produto Analítico: Previsão e análise de séries temporais de focos de queimadas no Brasil.
